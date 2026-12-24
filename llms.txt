@@ -1,0 +1,12 @@
+# Khanna Disclosures
+
+> Every printed line of the financial disclosure reports of U.S. Rep. Ro Khanna, 2013 to 2026-12-10, each tied to filing, page and line.
+
+- Transactions (51469): https://kevinnbass.github.io/khanna-disclosures/data/download/transactions.csv
+- Holdings (24277 Schedule A lines: 23979 assets and 298 lines that are part of the asset above): https://kevinnbass.github.io/khanna-disclosures/data/download/holdings.csv
+- Filings (154): https://kevinnbass.github.io/khanna-disclosures/data/download/filings.csv
+- One company: https://kevinnbass.github.io/khanna-disclosures/company/ID/ (list: https://kevinnbass.github.io/khanna-disclosures/companies/)
+- One line with its scan: https://kevinnbass.github.io/khanna-disclosures/explore/?line=FILING-PAGE-LINE
+- What the numbers mean: https://kevinnbass.github.io/khanna-disclosures/about/
+
+Amounts are the ranges printed on the form. A trade printed in both a trade report and an annual report is listed once. Most entries belong to a spouse or dependent child.
