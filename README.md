@@ -11,6 +11,6 @@ Site: https://kevinnbass.github.io/khanna-disclosures/
 
 The source is the public record published by the [Clerk of the House](https://disclosures-clerk.house.gov/). Amounts on these forms are ranges. Company names, tickers and sectors are added; `asset_as_printed` is what the form says.
 
-The tables are free to use without permission (CC0). The typeface Public Sans is under the SIL Open Font License.
+The tables are free to use without permission (CC0). They are drawn from public reports, and federal law limits the use of those: not for an unlawful purpose, not for a commercial purpose (other than by news and communications media for dissemination to the general public), not to set a credit rating, and not to ask for money (5 U.S.C. 13107). The typeface Public Sans is under the SIL Open Font License.
 
 If a line differs from its scan, please open an issue with the line number.
